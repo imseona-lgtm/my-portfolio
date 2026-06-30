@@ -504,12 +504,21 @@ function initGrid() {
     });
   });
 
-  // Recalculate on resize
+  // Recalculate on resize — width change: re-distribute; height-only change (mobile address bar): just update height
   let resizeTimer;
+  let lastWidth = window.innerWidth;
   window.addEventListener('resize', () => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
-      if (!isListView) distributeToGrid();
+      if (!isListView) {
+        const currentWidth = window.innerWidth;
+        if (currentWidth !== lastWidth) {
+          lastWidth = currentWidth;
+          distributeToGrid();
+        } else {
+          updateGridHeight();
+        }
+      }
     }, 100);
   });
 }
@@ -581,7 +590,10 @@ function initDetail() {
           const enParas = parts[1].split('\n\n').map(p => `<p class="detail-text-desc detail-text-desc-en">${p}</p>`).join('');
           return `<p class="detail-text-desc detail-text-desc-ko">${parts[0]}</p>${enParas}`;
         }
-        return project.desc.split('\n\n').map(p => `<p class="detail-text-desc">${p.replace(/\n/g, '<br>')}</p>`).join('');
+        return project.desc.split('\n\n').map(p => {
+          const isLabel = /^<strong>[^<]*<\/strong>$/.test(p.trim());
+          return `<p class="detail-text-desc${isLabel ? ' detail-text-label' : ''}">${p.replace(/\n/g, '<br>')}</p>`;
+        }).join('');
       })()}
     </div>
   `;
