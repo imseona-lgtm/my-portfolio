@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seona Lim — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">IMSEONA</a>
+      <nav>
+        <a href="index.html" class="active">Work</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="filter-bar">
+    <div class="filter-bar-inner">
+      <div class="filter-btns-group">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="graphic">Graphic</button>
+        <button class="filter-btn" data-filter="identity">Identity</button>
+        <button class="filter-btn" data-filter="editorial">Editorial</button>
+        <button class="filter-btn" data-filter="research">Research</button>
+        <button class="filter-btn" data-filter="exhibition">Exhibition</button>
+        <button class="filter-btn" data-filter="studio-mof">Studio MOF</button>
+      </div>
+      <div class="view-toggle">
+        <button class="view-btn active" data-view="grid" title="Grid view">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="0" y="0" width="5.5" height="5.5" fill="currentColor"/><rect x="7.5" y="0" width="5.5" height="5.5" fill="currentColor"/><rect x="0" y="7.5" width="5.5" height="5.5" fill="currentColor"/><rect x="7.5" y="7.5" width="5.5" height="5.5" fill="currentColor"/></svg>
+        </button>
+        <button class="view-btn" data-view="list" title="List view">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="0" y="0.5" width="13" height="2" fill="currentColor"/><rect x="0" y="5.5" width="13" height="2" fill="currentColor"/><rect x="0" y="10.5" width="13" height="2" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid" id="project-grid"></div>
+
+  <footer>
+    <p>© 2024 Seona Lim</p>
+    <p>Seoul, KR</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

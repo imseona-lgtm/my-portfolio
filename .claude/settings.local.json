@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof -ti:3000)",
+      "Bash(xargs kill -9)",
+      "Bash(python3 -m http.server 3000)",
+      "Bash(curl -s \"http://localhost:3000/project.html?id=seoul-visual-identity\")",
+      "Bash(curl -s \"http://localhost:3000/main.js\")",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s \"http://localhost:8765/project.html\")",
+      "Bash(npx playwright *)",
+      "Bash(node -e \"require\\('playwright'\\)\")"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">IMSEONA</a>
+      <nav>
+        <a href="index.html">Work</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="filter-bar">
+    <div class="filter-bar-inner">
+      <button class="filter-btn" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="graphic">Graphic</button>
+      <button class="filter-btn" data-filter="identity">Identity</button>
+      <button class="filter-btn" data-filter="editorial">Editorial</button>
+      <button class="filter-btn" data-filter="research">Research</button>
+      <button class="filter-btn" data-filter="exhibition">Exhibition</button>
+      <button class="filter-btn" data-filter="studio-mof">Studio MOF</button>
+    </div>
+  </div>
+
+  <a href="index.html" class="project-back">
+    <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 5H13M0 5L4.5 1M0 5L4.5 9" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Back to Work
+  </a>
+
+  <div id="project-detail"></div>
+
+  <footer>
+    <p>© 2024 Seona Lim</p>
+    <p>Seoul, KR</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
