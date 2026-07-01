@@ -252,7 +252,7 @@ const projects = [
     year: '2023',
     tags: ['identity', 'graphic'],
     tagLabel: 'Identity / Graphic',
-    desc: '',
+    desc: 'Design © Seona Lim, Jiyon Han\nPhotography courtesy of the National Museum of Korea.',
     thumbSrc: 'images/project14-01.jpg',
     images: [
       { src: 'images/project14-01.jpg' },
@@ -270,7 +270,7 @@ const projects = [
     year: '2023',
     tags: ['identity', 'graphic'],
     tagLabel: 'Identity / Graphic',
-    desc: '',
+    desc: 'Design © Seona Lim, Jiyon Han\nPhotography courtesy of the National Museum of Korea.',
     thumbSrc: 'images/project15-02.jpg',
     images: [
       { src: 'images/project15-01.jpg' },
@@ -304,7 +304,7 @@ const projects = [
     year: '2020',
     tags: ['graphic', 'identity'],
     tagLabel: 'Graphic / Identity',
-    desc: '',
+    desc: 'Design © Seona Lim, Jiyon Han\nPhotography courtesy of the National Museum of Korea.',
     thumbSrc: 'images/project17-07.jpg',
     images: [
       { src: 'images/project017-01.jpg' },
